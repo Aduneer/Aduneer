@@ -30,6 +30,13 @@ Most things here are experiments, tools, or attempts to understand something a l
     alt="Boot.dev Backend Developer Path certificate"
   >
 </a>
+<a href="https://www.boot.dev/certificates/66078c82-72e6-495c-9671-9133a3a4b523">
+  <img
+    src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/66078c82-72e6-495c-9671-9133a3a4b523.jpeg?v=1791115879"
+    width="240"
+    alt="Boot.dev Data Analyst Learning Path certificate"
+  >
+</a>
 
 </details>
 
