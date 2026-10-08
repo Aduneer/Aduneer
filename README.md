@@ -37,6 +37,13 @@ Most things here are experiments, tools, or attempts to understand something a l
     alt="Boot.dev Data Analyst Learning Path certificate"
   >
 </a>
+<a href="https://www.boot.dev/certificates/de55e023-571f-4436-b794-14e8e8687091">
+  <img
+    src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/de55e023-571f-4436-b794-14e8e8687091.jpeg?v=1791486851"
+    width="240"
+    alt="Boot.dev DevOps Engineer Path Certificate"
+  >
+</a>
 
 </details>
 
