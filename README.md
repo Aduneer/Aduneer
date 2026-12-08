@@ -10,6 +10,11 @@ No fixed niche. I mostly follow whatever rabbit hole looks interesting.
 
 Most things here are experiments, tools, or attempts to understand something a little better.
 
+#### Currently building
+
+- **[Meatbench](https://meatbench.github.io)** — take real AI
+  benchmarks (GSM8K, BIG-Bench Hard, ARC-AGI, …), graded like the
+  models. Find out when AI passed you. ([source](https://github.com/Meatbench/meatbench.github.io))
 ---
 
 <details>
