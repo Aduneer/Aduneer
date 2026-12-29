@@ -1,3 +1,7 @@
+<img width="1500" height="500" alt="banner-1500" src="https://github.com/user-attachments/assets/5581b9eb-c94d-47b7-bec9-3e822788f504" />
+
+---
+
 every project here started as "a small weekend thing".
 
 mostly go, python and c++. rust when something annoys me enough.
